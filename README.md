@@ -10,6 +10,7 @@
   </a>
 </p>
 
+
 > **Legal Notice:** Non-profit fan project. No copyrighted games, ISOs, or game assets are hosted or distributed here. Everyone must provide their own legitimate copy from their original physical disc or digital purchase.
 
 **LosSantos-RePort** is a unified custom launcher and multiplayer server suite inspired by *Grand Theft Auto V*, built exclusively for **Real PlayStation 3**, **PC Legacy (Windows 8 / 8.1 / 10)**, and **Android 8.0+** devices powered by **ARM Mali** and **Qualcomm Snapdragon** GPUs (from 2018 devices to modern flagships). *(Sorry Xbox 360, Windows 11, and iOS fans).*
