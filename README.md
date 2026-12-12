@@ -6,7 +6,8 @@
 
 **Note:** Non-profit fan project. No games, ISOs, or keys are uploaded here; everyone must provide their own copy from their original disc or legally purchased PS3/PC digital download.
 
-This is a unified launcher and custom multiplayer server hub inspired by **LS V**, built exclusively for **PS3, Windows PC (8/10), and ARM Mali / Qualcomm Snapdragon GPUs (2018 to 2026)**. *(Sorry Xbox 360 fans, this edition focuses strictly on PS3 and PC architectures).*
+This is a unified launcher and custom multiplayer server hub inspired by **LS V**, built exclusively for **PS3, Windows PC (8/10), and ARM Mali / Qualcomm Snapdragon GPUs (2018 to 2026)**. *(Sorry Xbox 360 fans, this edition focuses strictly on PS3 and PC architectures) * **Real-Time Online Multiplayer with Real Players:** Connect and play in real time with friends and other community players in public or private lobbies (Free Roam, Races, and Heists), available across both **Real PS3 + Android (Mali/Snapdragon)** cross-play sessions and **PC Legacy (Windows 8/10)**.
+.*
 
 ### Features
 * **PS3 & PC Focus:** Launch the PS3 or PC editions from a single clean interface with full gamepad support.
