@@ -1,0 +1,30 @@
+name: Build Windows EXE (Nuitka)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-exe:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build dns_server.exe with Nuitka
+        uses: Nuitka/Nuitka-Action@main
+        with:
+          script-name: dns_server.py
+          mode: onefile
+          output-dir: build
+
+      - name: Upload Windows EXE
+        uses: actions/upload-artifact@v4
+        with:
+          name: LosSantos-RePort-dns-server-exe
+          path: build/*.exe
+          
